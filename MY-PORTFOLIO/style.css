@@ -1,0 +1,50 @@
+.body{
+    background-color: rgb(8, 8, 27);
+
+}
+.rounded-circle{
+    margin-top: 150px;
+}
+.hero{
+    margin-top: 200px
+}
+.about-image{
+    margin-left: 165px;
+}
+.about-p{
+    margin-right: 20px;
+    line-height: 30px;
+}
+.service{
+    margin-left: 10px;
+    margin-top: 20px;
+}
+.bg-success:hover{
+    transform: scale(1.05);
+    border: 2px solid white;
+
+}
+.bg-success{
+    transition: transform 0.55 s linear;
+}
+img:hover{
+    transform: scale(1.05);
+    border: 2px solid white;
+}
+img{
+    transition: transform 0.55 s linear;
+}
+.neon-text {
+    color: #fff;
+    text-shadow: 0 0 5px #ff005e, 0 0 10px #ff005e, 0 0 20px #ff005e, 0 0 40px #ff005e, 0 0 80px #ff005e;
+    animation: glow 1.5s infinite alternate;
+}
+
+@keyframes glow {
+    0% {
+        text-shadow: 0 0 5px #ff005e, 0 0 10px #ff005e, 0 0 20px #ff005e, 0 0 40px #ff005e, 0 0 80px #ff005e;
+    }
+    100% {
+        text-shadow: 0 0 10px #00d4ff, 0 0 20px #00d4ff, 0 0 40px #00d4ff, 0 0 80px #00d4ff, 0 0 160px #00d4ff;
+    }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+
+    <h1 class="text-center text-warning">HELLO WORLD</h1>
+    <H2 class="text-center text-danger">HII</H2>
+    <div class="text-center">
+        <span class="text-success fs-1 fw-bold fst-italic">THIS IS A SPAN TAG</span>
+    </div>
+    <div class="text-center">
+        <span class="text-warning fs-1 fw-bold">Python</span>
+        <span class="texr-success fs-1 fw-bold">Django</span>
+    </div>
+    <div>
+        <p class="lh-lg">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur ullam repellendus,
+            voluptatibus quos ad
+            optio minus ipsam quidem. Tempore soluta porro, consequuntur suscipit quia modi numquam quisquam obcaecati
+            impedit consequatur?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, temporibus? Nihil, consectetur dicta. Possimus
+            accusantium praesentium animi neque quasi fuga est ut corrupti, eos sed quas excepturi dicta sint magnam.
+        </p>
+
+
+
+
+
+    </div>
+
+
+</body>
+
+</html>

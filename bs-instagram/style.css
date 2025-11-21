@@ -1,0 +1,61 @@
+body{
+    background-color: aqua;
+    width: 100%;
+    min-height: 200px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.container{
+ 
+    margin-top: 200px;
+    min-height: 500px;
+    width: auto;
+    
+
+}
+.profile{
+    background-color: white;
+    padding: 5px;
+    border-radius: 50%;
+}
+.name{
+    color: white;
+    margin-left: 8px;
+
+}
+.follow{
+    margin-left:525px;
+    padding: 3px;
+}
+.kebab{
+    background-color: white;
+    margin-left: 10px;
+    padding: 2px;
+}
+img{
+    width: 100%;
+    min-height: 100px;
+}
+.left-label{
+    color: white;
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.right-label{
+    margin-left: 630px;
+}
+.footer{
+    color: white;
+}
+.fa-comment{
+    margin-left: 20px;
+}
+.fa-paper-plane{
+    margin-left: 20px;
+}
+.fa-bookmark{
+    margin-right: 30px;
+}
